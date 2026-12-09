@@ -7,4 +7,6 @@
         }
       },
     "terminal.integrated.defaultProfile.windows": "PowerShell",
+    "cmake.sourceDirectory": "/home/kali/lab01/src",
+    "cmake.autoDetectSourceDirectory": false,
 }
